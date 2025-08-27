@@ -1,0 +1,12 @@
+{
+  "appId": "com.schuldata.togo",
+  "appName": "SchulData Togo",
+  "webDir": "build",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#ffffff",
+    "allowMixedContent": true
+  }
+}

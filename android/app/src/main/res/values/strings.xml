@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SchulData Togo</string>
+    <string name="title_activity_main">SchulData Togo</string>
+    <string name="package_name">com.schuldata.togo</string>
+    <string name="custom_url_scheme">com.schuldata.togo</string>
+</resources>
